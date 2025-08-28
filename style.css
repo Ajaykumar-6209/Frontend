@@ -1,88 +1,259 @@
 *{
-    margin: 0;
+    font-family: sans-serif;
+}
+body{
+    background-color: rgb(10, 0, 0);
+   margin:0;
     padding: 0;
-    font-family: Arial, sans-serif;
 }
 
-a{
-    color: black;
-    font-weight: 550;
-    text-decoration: none;
-}
-
-header{
-    height: 60px;
-    background-color: #806BDC;
-    text-align: center;
-}
-
-.NavBar{
-    padding-top: 18px;
-}
-
-#navbar-title{
-    color: white;
-    font-size: 25px;
-}
-
-.Items{
-    padding-top: 15px;
-    padding-bottom: 15px;
-}
-
-#item-table{
-    width: 100%;
-    text-align: center;
-}
-
-.Item-img{
-    height: 64px;
-}
-
-.Item-tag{
-    font-size: 14px;
-}
-
-.Item-tag:hover{
-    color: #806BDC;
-}
-
-.Shopping-container{
-    background-color: lightgrey;
-    text-align: center;
-    padding-bottom: 30px;
-}
-
-#shopping-time-img{
-    margin-top: 30px;
-    width: 90vw;
-    height: 60vh;
-}
-
-.Sales-table{
-    width: 90vw;
-    margin: auto;
-    border: 1px solid grey;
-    border-collapse: collapse;
-    padding: 12px;
-}
-
-.Sales-table-head{
-    background-color: #806BDC;
-}
-
-/* Update the code below this comment */
-.Information{
-    width: 92vw;
-    margin: 20px;
-    font-size: 11px;
-    color: #878787;
-    list-style-position: inside;
-}
-footer{
-    height:50px;
-    padding-top:28px;
+.main{
     background-color: black;
+    height:60px;
+    display: flex;
+    gap:40px;
+    /* border-radius: 5px; */
+
+}
+.min-logo img{
+    height:18.5px;
+    /* width: 19px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor:pointer;
+    margin: 10px 20px;
+    padding: 10px;
+    gap:40px;
+}
+.list{
+    display: flex;
+    gap:50px;
+    color:white;
+    list-style: none;
+    margin: 10px  10px ;
+    justify-content: space-between;
+    /* align-content: space-between; */
+    font-weight:bold;
+    font-size: 1em;
+}
+.list li{
+    padding:10px;
+    font-size:1em;
+}
+.list li:hover{
+    color:black;
+    background-color: lightgray;
+    border-radius: 5px;
+    box-shadow:rgba(0,0,0,0.16) 0 10px 36px 0px, rgba(0,0,0,0.06)0px 0px 0px 1px;
+}
+.search i{
+    text-align: center;
+     color:white;
+     padding:10px;
+     margin:10px;  
+}
+.search i:hover{
+    color:black;
+    background-color: white;
+    border-radius: 50%;
+}
+#language {
+        width:50.6px;
+        height:42px;
+        font-size: 1em;
+        font-weight:bold;
+        color:white;
+        border:none;
+        outline:none;
+        background-color: black;
+        cursor:pointer;
+        margin:10px;
+        padding:5px;
+
+}
+#language:hover{
+    color:black;
+    background-color:white;
+    border-radius: 5px;
+}
+.genre{
     color:white;
     text-align:center;
+    margin:10px;
+    padding:10px;
+    font-size: bolder;
 }
+.genre:hover{
+    color: black;
+    background-color: white;
+    border-radius: 5px;
+}
+.profile{
+   margin:10px;
+   padding:10px;
+   color:white;
+   height:4em;
+   width:3em;
+}
+.btn{
+  background-color: #0f79af;
+  color:#fff;
+  font-size:16px;
+  font-weight: 600;
+  margin:10px;
+  padding: 10px 10px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+
+}
+.btn:hover{
+    box-shadow: rgba(0,0,0,0.16) 0px 10px 36px 0px,
+    rgba(0,0,0,0.06) 0px 0px 0px 1px;
+    opacity: 1;
+}
+.hero{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding:60px 40px; */
+    /* min-width: 100vh; */
+    color:#fff;
+    position: relative;
+    background: linear-gradient(to right, black 40%, #004aad 100%);
+}
+.hero-text{
+    
+    max-width:500px;
+}
+.hero-text h1{
+    font-size:42px;
+    margin-bottom: 20px;
+    position: absolute;
+    left:10%;
+    top: 10%;
+    
+    
+}
+.hero-text p{
+    position:absolute;
+    top: 27%;
+    left:12%;
+    font-size: 18px;
+    /* margin-bottom:20px; */
+    color:#ddd;
+}
+.hero-text button{
+    position: absolute;
+    left:12%;
+    padding:12px 20px;
+    font-size:16px;
+    background:#ffff;
+    border-radius:6px;
+    cursor:pointer;
+}
+.movie-2{
+    display: flex;
+    justify-content: space-between;
+    color:white;
+    position: relative;
+    background: linear-gradient(to right, black 40%, #004aad 100%);
+}
+.movie-rentals h1{
+    font-size:40px;
+    font-weight: bold;
+    position: absolute;
+    top:15%;
+    left:5%;
+}
+.movie-rentals p{
+    font-size:20px;
+    font-weight:bold;
+    position: absolute;
+    top:25%;
+    left:5%;
+}
+.movie-rentals button{
+     position: absolute;
+     top:35%;
+    left:5%;
+    padding:12px 20px;
+    font-size:16px;
+    background:#ffff;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+}
+.subscriptions {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px;
+  background: #000; /* dark background like Prime Video */
+  color: white;
+}
+
+.subscriptions .left {
+  flex: 1;
+}
+
+.subscriptions .left h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.subscriptions .left p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.subscriptions .right {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.subscriptions .box {
+  background: #111;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.subscriptions .box img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+
+footer {
+  background: #232f3e; 
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+footer .logo img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+footer .links {
+  margin: 10px 0;
+}
+
+footer .links a {
+  color: #ddd;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer .links a:hover {
+  text-decoration: underline;
+}
+
